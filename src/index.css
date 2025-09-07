@@ -1,0 +1,27 @@
+/* frontend/src/index.css - basic app styles */
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#root {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: Inter, Roboto, -apple-system, "Segoe UI", "Helvetica Neue", Arial;
+  background: #f3f4f6;
+  color: #0d0d0d;
+}
+
+/* small helpers used by components */
+button {
+  cursor: pointer;
+}
+input {
+  font: inherit;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
